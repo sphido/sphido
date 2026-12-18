@@ -42,6 +42,6 @@
 	},
 	"dependencies": {
 		"@sphido/core": "workspace:*",
-		"js-yaml": "^5.5.0"
+		"js-yaml": "^5.6.0"
 	}
 }

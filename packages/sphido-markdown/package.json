@@ -46,6 +46,6 @@
 	},
 	"dependencies": {
 		"@sphido/core": "workspace:*",
-		"satteri": "^0.11.6"
+		"satteri": "^0.11.7"
 	}
 }
