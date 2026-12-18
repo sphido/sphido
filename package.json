@@ -22,17 +22,17 @@
 	"engines": {
 		"node": ">=22"
 	},
-	"packageManager": "pnpm@12.16.1",
+	"packageManager": "pnpm@12.30.1",
 	"scripts": {
 		"test": "turbo run test && biome ci",
 		"format": "biome check --fix",
 		"build": "turbo run build"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.4",
+		"@biomejs/biome": "^2.6.11",
 		"@ozzyczech/tsconfig": "catalog:",
-		"@types/node": "^26.6.6",
-		"turbo": "^2.11.10",
+		"@types/node": "^26.6.12",
+		"turbo": "^2.11.17",
 		"typescript": "catalog:"
 	}
 }
